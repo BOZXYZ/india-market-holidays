@@ -56,7 +56,7 @@ Source: MCX circular [MCX/TRD/719/2026](https://www.mcxindia.com/docs/default-so
 
 Lists for 2023 to 2025 are there too, for backtesting: [2023](https://marketholidays.in/2023), [2024](https://marketholidays.in/2024), [2025](https://marketholidays.in/2025).
 
-Bank holidays differ by city, because RBI publishes a list for each regional office. As of 30 December 2026, RBI has published 2027 lists for 33 of 34 offices; only Chandigarh is still missing. See [bank holidays by city](https://marketholidays.in/bank-holidays-by-city).
+Bank holidays differ by city, because RBI publishes a list for each regional office. As of 31 December 2026, RBI has published 2027 lists for all 34 offices. See [bank holidays by city](https://marketholidays.in/bank-holidays-by-city).
 
 ## API
 
